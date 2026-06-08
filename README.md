@@ -30,7 +30,7 @@ Topics: enterprise GenAI, coding agents, RAG, LLM engineering, and agent archite
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/casper-hsieh/) | [X](https://x.com/casper_chsieh) | [GitHub](https://github.com/casper7995)
+[LinkedIn](https://www.linkedin.com/in/casper-hsieh/) | [X](https://x.com/casper_chsieh) | [GitHub](https://github.com/casper7995) | [Cursor](https://cursor.com/@casper)
 
 ## Stack
 
