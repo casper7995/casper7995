@@ -18,7 +18,7 @@ Singapore | [casperhsieh.io](https://casperhsieh.io) | [chsieh7995@gmail.com](ma
 | Project | Description | Link |
 |--------|-------------|------|
 | EnduranceCoach AI | AI-powered endurance coaching platform with Garmin and WHOOP integration | [endurancecoaching.ai](https://endurancecoaching.ai) |
-| Claude Code Architect Copilot | Commands, skills, and hooks for structured Claude Code workflows | [GitHub](https://github.com/casper7995/claude-code-architect-copilot) |
+| AI Agent Solution Architect | Commands, skills, hooks, and templates for Claude Code, Cursor, and Codex | [GitHub](https://github.com/casper7995/ai-agent-solution-architect) |
 | Bug Detective | Browser game built for Vibe Jam 2026 using Three.js and Cloudflare | [Play](https://bug-detective.pages.dev/) |
 | WHOOP Integration Showcase | Static demo showing how recovery data could inform EnduranceCoach AI recommendations | [Demo](https://casper7995.github.io/whoop-integration-showcase/) |
 
